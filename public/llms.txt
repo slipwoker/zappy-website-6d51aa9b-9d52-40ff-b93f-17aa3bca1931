@@ -1,0 +1,104 @@
+# Halom yakov — Generative Engine Optimization Map
+
+> A Bukharian restaurant offering traditional Central Asian cuisine including popular dishes such as samosa (sambusa), manto (steamed dumplings), osh plov (rice dish), and bakhsh. The restaurant features a classic beverage selection with Coca-Cola regular and zero. Payment is accepted in cash or bank transfer, and the website should include photos of every dish and item on the menu.
+
+---
+
+## Pages
+
+### בית
+https://halom-yakov-6d51aa9b.zappy5.app
+מחפש אוכל בוכרי אמיתי? ב-Halom yakov תמצא סמבוסה, מאנטו, אוש פלוב ובחש מסורתיים. תמונות של כל מנה, קוקה־קולה צוננת ותשלום במזומן או העברה. בוא לטעום מסורת.
+
+### אודות
+https://halom-yakov-6d51aa9b.zappy5.app/about
+מי אנחנו ומה מניע אותנו? הכירו את המסע הקולינרי של Halom yakov, מסעדה בוכרית שמביאה את המטבח המרכז־אסייתי עם מנות כמו מאנטו ובחש ישר לשולחן שלכם. הצטרפו לחוויה.
+
+### גלריה
+https://halom-yakov-6d51aa9b.zappy5.app/gallery
+תמונות שיעשו לכם חשק: הגלריה של Halom yakov חושפת כל סמבוסה זהובה, צלחת אוש פלוב מהבילה ומאנטו עסיסי. רעבים? הדפדוף הזה יביא אתכם אלינו עוד היום.
+
+### צור קשר
+https://halom-yakov-6d51aa9b.zappy5.app/contact
+רוצים להזמין מקום או לשאול על תשלום במזומן והעברה בנקאית? צרו קשר עם Halom yakov עוד עכשיו ותיהנו ממנות בוכריות אמיתיות עם קוקה־קולה רגיל או זירו. אנחנו מחכים.
+
+### Products
+https://halom-yakov-6d51aa9b.zappy5.app/products
+המוצרים שלנו - Halom yakov
+
+### Cart
+https://halom-yakov-6d51aa9b.zappy5.app/cart
+עגלת הקניות שלך
+
+### Checkout
+https://halom-yakov-6d51aa9b.zappy5.app/checkout
+תשלום
+
+### Login
+https://halom-yakov-6d51aa9b.zappy5.app/login
+התחברות לקוחות
+
+### Account
+https://halom-yakov-6d51aa9b.zappy5.app/account
+החשבון שלי
+
+### Order Success
+https://halom-yakov-6d51aa9b.zappy5.app/order-success
+תודה על ההזמנה
+
+### Product Detail
+https://halom-yakov-6d51aa9b.zappy5.app/product/:slug
+פרטי המוצר - Halom yakov
+
+### Category
+https://halom-yakov-6d51aa9b.zappy5.app/category/:slug
+מוצרים - Halom yakov
+
+### תודה שפניתם אלינו
+https://halom-yakov-6d51aa9b.zappy5.app/thank-you
+Halom yakov - תודה שפניתם אלינו
+
+## Legal & Policy
+
+### Privacy Policy
+https://halom-yakov-6d51aa9b.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://halom-yakov-6d51aa9b.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://halom-yakov-6d51aa9b.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## Products
+
+_No products are currently configured._
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Halom yakov
+A Bukharian restaurant offering traditional Central Asian cuisine including popular dishes such as samosa (sambusa), manto (steamed dumplings), osh plov (rice dish), and bakhsh. The restaurant features a classic beverage selection with Coca-Cola regular and zero. Payment is accepted in cash or bank transfer, and the website should include photos of every dish and item on the menu.
+
+## Target Audience
+- חובבי מטבח בוכרי
+- פודיז מקומיים
+- משפחות המחפשות חוויה
+
+## Industry
+Restaurant
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://halom-yakov-6d51aa9b.zappy5.app/sitemap.xml
+- Robots: https://halom-yakov-6d51aa9b.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://halom-yakov-6d51aa9b.zappy5.app/llms-full.txt
+- Products (JSON): https://halom-yakov-6d51aa9b.zappy5.app/products.json
+- Products (Google Merchant RSS): https://halom-yakov-6d51aa9b.zappy5.app/product-feed.xml
