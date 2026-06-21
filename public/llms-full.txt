@@ -2,13 +2,13 @@
 
 A Bukharian restaurant offering traditional Central Asian cuisine including popular dishes such as samosa (sambusa), manto (steamed dumplings), osh plov (rice dish), and bakhsh. The restaurant features a classic beverage selection with Coca-Cola regular and zero. Payment is accepted in cash or bank transfer, and the website should include photos of every dish and item on the menu.
 
-Source: https://halom-yakov-6d51aa9b.zappy5.app
+Source: https://example.com
 
 ---
 
 ## מסעדה בוכרית אותנטית מחכה לך — Halom yakov
 
-URL: https://halom-yakov-6d51aa9b.zappy5.app
+URL: https://example.com
 Description: מחפש אוכל בוכרי אמיתי? ב-Halom yakov תמצא סמבוסה, מאנטו, אוש פלוב ובחש מסורתיים. תמונות של כל מנה, קוקה־קולה צוננת ותשלום במזומן או העברה. בוא לטעום מסורת.
 
 מסעדה בוכרית אותנטית מחכה לך — Halom yakov
@@ -454,7 +454,7 @@ Description: מחפש אוכל בוכרי אמיתי? ב-Halom yakov תמצא ס
 
 ## גלו את הסיפור של הטעמים הבוכריים — Halom yakov
 
-URL: https://halom-yakov-6d51aa9b.zappy5.app/about
+URL: https://example.com/about
 Description: מי אנחנו ומה מניע אותנו? הכירו את המסע הקולינרי של Halom yakov, מסעדה בוכרית שמביאה את המטבח המרכז־אסייתי עם מנות כמו מאנטו ובחש ישר לשולחן שלכם. הצטרפו לחוויה.
 
 גלו את הסיפור של הטעמים הבוכריים — Halom yakov
@@ -856,7 +856,7 @@ Description: מי אנחנו ומה מניע אותנו? הכירו את המס�
 
 ## הציצו לכל מנה מהתנור לצלחת — Halom yakov
 
-URL: https://halom-yakov-6d51aa9b.zappy5.app/gallery
+URL: https://example.com/gallery
 Description: תמונות שיעשו לכם חשק: הגלריה של Halom yakov חושפת כל סמבוסה זהובה, צלחת אוש פלוב מהבילה ומאנטו עסיסי. רעבים? הדפדוף הזה יביא אתכם אלינו עוד היום.
 
 הציצו לכל מנה מהתנור לצלחת — Halom yakov
@@ -1239,7 +1239,7 @@ Description: תמונות שיעשו לכם חשק: הגלריה של Halom yako
 
 ## הזמינו שולחן או בואו לפגוש אותנו — Halom yakov
 
-URL: https://halom-yakov-6d51aa9b.zappy5.app/contact
+URL: https://example.com/contact
 Description: רוצים להזמין מקום או לשאול על תשלום במזומן והעברה בנקאית? צרו קשר עם Halom yakov עוד עכשיו ותיהנו ממנות בוכריות אמיתיות עם קוקה־קולה רגיל או זירו. אנחנו מחכים.
 
 הזמינו שולחן או בואו לפגוש אותנו — Halom yakov
@@ -1604,7 +1604,7 @@ Description: רוצים להזמין מקום או לשאול על תשלום ב
 
 ## מוצרים
 
-URL: https://halom-yakov-6d51aa9b.zappy5.app/products
+URL: https://example.com/products
 Description: המוצרים שלנו - Halom yakov
 
 מוצרים - Halom yakov
@@ -1856,7 +1856,7 @@ Description: המוצרים שלנו - Halom yakov
 
 ## עגלת קניות
 
-URL: https://halom-yakov-6d51aa9b.zappy5.app/cart
+URL: https://example.com/cart
 Description: עגלת הקניות שלך
 
 עגלת קניות - Halom yakov
@@ -2084,7 +2084,7 @@ Description: עגלת הקניות שלך
 
 ## תשלום
 
-URL: https://halom-yakov-6d51aa9b.zappy5.app/checkout
+URL: https://example.com/checkout
 Description: תשלום
 
 תשלום - Halom yakov
@@ -2498,7 +2498,7 @@ Description: תשלום
 
 ## התחברות
 
-URL: https://halom-yakov-6d51aa9b.zappy5.app/login
+URL: https://example.com/login
 Description: התחברות לקוחות
 
 התחברות - Halom yakov
@@ -2733,7 +2733,7 @@ Description: התחברות לקוחות
 
 ## החשבון שלי
 
-URL: https://halom-yakov-6d51aa9b.zappy5.app/account
+URL: https://example.com/account
 Description: החשבון שלי
 
 החשבון שלי - Halom yakov
@@ -3123,7 +3123,7 @@ Description: החשבון שלי
 
 ## ההזמנה התקבלה!
 
-URL: https://halom-yakov-6d51aa9b.zappy5.app/order-success
+URL: https://example.com/order-success
 Description: תודה על ההזמנה
 
 ההזמנה התקבלה! - Halom yakov
@@ -3375,7 +3375,7 @@ Description: תודה על ההזמנה
 
 ## מדיניות החזרות
 
-URL: https://halom-yakov-6d51aa9b.zappy5.app/return-policy
+URL: https://example.com/return-policy
 Description: מדיניות החזרת מוצרים - זכויותיכם להחזרה והחלפה בהתאם לחוק
 
 מדיניות החזרות - Halom yakov
@@ -3656,7 +3656,7 @@ Halom yakov מחויבת לשביעות רצון לקוחותיה. מדיניו�
 
 ## פרטי המוצר
 
-URL: https://halom-yakov-6d51aa9b.zappy5.app/product/:slug
+URL: https://example.com/product/:slug
 Description: פרטי המוצר - Halom yakov
 
 פרטי המוצר - Halom yakov
@@ -3886,7 +3886,7 @@ Description: פרטי המוצר - Halom yakov
 
 ## מוצרים
 
-URL: https://halom-yakov-6d51aa9b.zappy5.app/category/:slug
+URL: https://example.com/category/:slug
 Description: מוצרים - Halom yakov
 
 מוצרים - Halom yakov
@@ -4140,7 +4140,7 @@ Description: מוצרים - Halom yakov
 
 ## מדיניות פרטיות
 
-URL: https://halom-yakov-6d51aa9b.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -4412,7 +4412,7 @@ Halom yakov ("החברה", "אנו", "שלנו") מחויבת להגן על פר
 
 ## הצהרת נגישות
 
-URL: https://halom-yakov-6d51aa9b.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -4693,7 +4693,7 @@ Halom yakov מחויבת להנגיש את השירותים לכלל הציבו�
 
 ## תנאי שימוש
 
-URL: https://halom-yakov-6d51aa9b.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -4993,7 +4993,7 @@ Halom yakov מספקת Restaurant דרך האתר. השירותים כפופים
 
 ## תודה שפניתם אלינו
 
-URL: https://halom-yakov-6d51aa9b.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: Halom yakov - תודה שפניתם אלינו
 
 תודה שפניתם אלינו
